@@ -1,3 +1,3 @@
-2.1.13
-v2.1.13:补齐播报端K线顺序防御,播报箱体价与界面显示口径对齐
-https://cdn.jsdelivr.net/gh/dyxs6789/doubaodan@main/doubaodan_2.1.13.apk
+2.1.14
+v2.1.14:新增「交叉记录」标签页——布林中轨(BOLL20中轨) x MA50 交叉，单币种+单周期不混合，显示该组合最近10次交叉(时间/上穿下穿/交叉价/现价与偏离/距今根数)，支持时间、交叉价、偏离三种排序；数据直连 oneget K线(未登录无数据)，低周期单独拉500根避免记录被截断
+https://cdn.jsdelivr.net/gh/dyxs6789/doubaodan@main/doubaodan_2.1.14.apk
